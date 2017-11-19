@@ -1,1 +1,1 @@
-a
+**Note:** The Neowiki is just for fun and is non-profit.
